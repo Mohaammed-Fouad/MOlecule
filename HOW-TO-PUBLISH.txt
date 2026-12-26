@@ -1,0 +1,36 @@
+HOW TO PUBLISH MOLECULE ON GITHUB PAGES
+=======================================
+
+BEFORE YOU PUBLISH
+1. Double-click index.html to try the game, then open about.html and read it.
+   It speaks in your name, so change anything you would not say.
+2. The page uses your photo, your background and your GitHub and LinkedIn links
+   from D:\Personal Workbench. Check that you want all of it public.
+   To thank your lecturers by name, ask them first, then search about.html
+   for FILL IN. That line is hidden until you fill it in.
+3. Everything you upload is public, including the exam answers in the code.
+
+PUBLISH (about 5 minutes)
+1. Sign in at https://github.com, click + at the top right, then New repository.
+2. Repository name: MOlecule (the links on the site expect this name). Choose Public, because the free plan needs it.
+   Leave "Add README" off, since this folder already has one.
+   Click Create repository.
+3. On the next page, click the link "uploading an existing file".
+4. Open D:\MOlecule, select everything inside it except this file, and drag it
+   into the browser. Drag the contents, not the MOlecule folder itself:
+   index.html must be at the top level.
+5. Wait until all the files are listed, then click Commit changes.
+6. In the repository, open Settings, then Pages in the left sidebar.
+   Under "Build and deployment", set Source to "Deploy from a branch".
+   Choose the branch "main" and the folder "/ (root)", then click Save.
+7. Wait up to 10 minutes. Your site will be at:
+   https://mohaammed-fouad.github.io/MOlecule/
+
+Capital letters matter in the part after the slash.
+
+AFTER IT IS LIVE
+- Open the link on your phone and in a private window, and solve one puzzle.
+- To show reviewers both worlds at once, add #preview:
+  https://mohaammed-fouad.github.io/MOlecule/#preview
+- To change a file later, open it on GitHub, click the pencil, edit and commit.
+  The site updates by itself within about 10 minutes.

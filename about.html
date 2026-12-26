@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About MOlecule</title>
+<meta name="description" content="Why MOlecule exists, how it works, and who makes it.">
+<meta property="og:title" content="About MOlecule">
+<meta property="og:description" content="Why MOlecule exists, how it works, and who makes it.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mohaammed-fouad.github.io/MOlecule/img/share.png">
+<meta name="theme-color" content="#7b1734">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="about">
+<main>
+<div class="hero"><img src="img/mascot.svg" alt="" width="180" height="143" style="flex:none;width:clamp(104px,20vw,180px);height:auto"><div><h1><a class="brandlink" href="index.html"><b>MO</b>lecule</a></h1><p>Learn cheminformatics by solving it by hand.</p></div></div>
+
+<section>
+<h2>Why I made this</h2>
+<p>Things stay in my head when I try them myself, so I want to teach that way. My goal is to make science simpler.</p>
+<p>Books are the best place to study cheminformatics, and they should stay the main source. What they can’t do is answer back when you try something.</p>
+<p>MOlecule is the interactive part. You draw the molecule, write the string, fill in the matrix or calculate the index by hand. If something is wrong, the game helps you find out why.</p>
+<p>It is for anyone who wants to study or review cheminformatics. It is free, and you don’t need an account.</p>
+<p><a class="btn" href="index.html">Start solving</a></p>
+</section>
+
+<section>
+<h2>How it works</h2>
+<ul>
+<li>Each world covers one chapter. World 1 is about how computers read molecules. World 2 covers descriptors, similarity and PCA.</li>
+<li>Each world has nine levels of short puzzles, 103 puzzles in all so far. Hints are there if you need them.</li>
+<li>Each world ends with an exam of 12 new problems, and 9 right answers pass it. Passing the World 1 exam opens World 2.</li>
+</ul>
+</section>
+
+<section>
+<h2>Who makes it</h2>
+<div class="who">
+<div class="photo"><img src="img/portrait.webp" alt="Portrait of Mohammed Fouad, drawn in burgundy and cream particles" width="840" height="840"><canvas id="portrait" aria-hidden="true"></canvas></div>
+<div>
+<p>I’m Mohammed Fouad, a cheminformatics student.</p>
+<p>I studied chemistry and started as a volunteer research assistant in Egypt, in electrochemistry. One project failed, and it got me thinking about computational work. That’s when I found cheminformatics.</p>
+<p>Now I’m in the first year (M1) of the Erasmus Mundus master’s Cheminformatics+, in the in silico drug design track, at Université Paris Cité and Università degli Studi di Milano.</p>
+<p><a href="https://github.com/Mohaammed-Fouad">GitHub</a> and <a href="https://www.linkedin.com/in/mohammed-fouad-chem/">LinkedIn</a></p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>How it was built and checked</h2>
+<p>I set the aim, the audience, the exam rule, the name and the colour. The puzzles and the code were written with Claude, an AI assistant.</p>
+<p>The molecule drawings come from RDKit, an open-source cheminformatics toolkit. The calculated answers in World 2 were worked out a second time by a separate program.</p>
+</section>
+
+<section>
+<h2>Where it stops</h2>
+<ul>
+<li>It covers two chapters so far. It is practice to go with a book, not a full course.</li>
+<li>A program can check the calculated answers, but not the concept questions. If you disagree with one, or find any other mistake, <a href="https://github.com/Mohaammed-Fouad/MOlecule/issues">tell me on GitHub</a>.</li>
+<li>The exams are for you. Nobody supervises them, and passing one is not a certificate.</li>
+<li>Your progress stays on one device, in one browser. If you clear your browser data, it is gone.</li>
+</ul>
+</section>
+
+<section>
+<h2>Sources</h2>
+<p>The choice of topics follows the first cheminformatics lectures of my Master’s programme. The site contains no slides or course documents.</p>
+<!-- FILL IN: once your lecturers agree to be named, add them here. Then delete this line and the line with the closing arrow.
+<p>Thanks to NAME and NAME, who teach the course.</p>
+-->
+<ul>
+<li>L. H. Hall and L. B. Kier, “The Molecular Connectivity Chi Indexes and Kappa Shape Indexes in Structure-Property Modeling”, in <i>Reviews in Computational Chemistry</i>, volume 2, 1991.</li>
+<li><a href="https://www.rdkit.org">RDKit</a>, open-source cheminformatics software.</li>
+<li>Fonts: Rubik and JetBrains Mono, under the SIL Open Font License.</li>
+</ul>
+<h2 style="margin-top:24px">Books to study from</h2>
+<ul>
+<li>A. R. Leach and V. J. Gillet, <i>An Introduction to Chemoinformatics</i>, Springer, 2007.</li>
+<li>J. Gasteiger and T. Engel (editors), <i>Chemoinformatics: A Textbook</i>, Wiley-VCH, 2003.</li>
+</ul>
+</section>
+
+<section>
+<h2>Your privacy</h2>
+<p>The game has no accounts, adverts or trackers. Your stars and exam results stay in your browser. The site is hosted on GitHub Pages, and GitHub logs visitors’ IP addresses for security.</p>
+</section>
+<div class="foot"><a href="index.html">Back to the game</a></div>
+</main>
+<script src="js/portrait.js"></script>
+</body>
+</html>
